@@ -1,0 +1,119 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito&display=swap');
+
+html {
+  background: url('desktop.png') no-repeat center center fixed; 
+  -webkit-background-size: cover;
+  -moz-background-size: cover;
+  -o-background-size: cover;
+  background-size: cover;
+}
+
+.center {
+  margin: 0;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  -ms-transform: translate(-50%, -50%);
+  transform: translate(-50%, -50%);
+}
+
+  h1 {
+    font: 100px 'Nunito', sans-serif;
+    color: #02de6c;
+    margin: 0px;
+    padding-bottom: 10px;
+    letter-spacing: 10px;
+    text-align: center;
+  }
+
+  h3 {
+    font: 24px 'Nunito', sans-serif;
+    color: #00CF64;
+    text-align: center;
+    margin-top: 0px;
+  }
+
+  label {
+    font: 24px 'Nunito', sans-serif;
+    color: #04b85a;
+    margin: 10px;
+  }
+
+  .box {
+    background-color: #F7F7F7;
+    font: 18px 'Nunito', sans-serif;
+    color: #292929;
+    margin: 10px;
+    border: 2px solid #04b85a;
+  }
+
+  .button {
+    background-color: #02de6c;
+    font: 24px 'Nunito', sans-serif;
+    color: #292929;
+    border-radius: 8px;
+    padding: 5px 8px;
+    
+  }
+
+  form {
+    text-align: center;
+  }
+
+  .options {
+    font: 16px 'Nunito', sans-serif;
+    color: #04b85a;
+    margin: 10px;
+    margin-left: 0px;
+  }
+
+  .indent {
+    margin-left: 5%;
+  }
+
+  @media only screen and (max-device-width: 1366px) {
+
+    html {
+      background: url('mobile.png') no-repeat center center fixed; 
+      -webkit-background-size: cover;
+      -moz-background-size: cover;
+      -o-background-size: cover;
+      background-size: cover;
+    }
+
+    h1 {
+        margin-top: 10%;
+        margin-bottom: 0px;
+        padding-bottom: 0px;
+    }
+    
+    h3 {
+      font-size: 24px;
+    }
+
+    label  {
+      font-size: 18px;
+      padding: 0px;
+      margin-right: 0px;
+      margin-top: 1%;
+  }
+
+    .box {
+      font-size: 16px;
+      padding: 0px;
+      margin-right: 0px;
+      margin-top: 1%;
+  }
+
+    .options {
+        font-size: 16px;
+        padding: 0px;
+        margin-right: 0px;
+        margin-top: 1%;
+    }
+
+    .button {
+      margin-top: 3%;
+    }
+
+}
